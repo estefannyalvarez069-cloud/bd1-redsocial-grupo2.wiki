@@ -1,5 +1,12 @@
+# Red Social Pascualina.
+
 > ### "Una base de datos bien diseñada no es solo un repositorio de tablas, sino el espejo digital de una comunidad; nuestro reto es capturar la dinámica de la interacción estudiantil para que los datos se conviertan en conexiones reales."
 > — *Adaptado de los fundamentos de diseño de Thomas Connolly.*
+
+## Integrantes del equipo
+* **Integrante 1:** Estefanny Álvarez Giraldo.
+* **Integrante 2:** Maria Camila Moreno Ocampo.
+* **Integrante 3:** Emmanuel Osorio Rios. 
 
 ## Breve descripción del caso
 
